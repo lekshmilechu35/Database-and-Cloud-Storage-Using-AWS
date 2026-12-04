@@ -39,19 +39,6 @@ The project uses Python to demonstrate database connectivity and cloud storage i
 - MySQL
 - Git and GitHub
 
-## Architecture
-
-```mermaid
-flowchart TD
-    A[User] --> B[Python Application]
-    B --> C[Amazon RDS - MySQL]
-    B --> D[Amazon S3]
-    E[AWS IAM Role] --> B
-    F[Security Groups] --> C
-    G[Amazon VPC] --> B
-    G --> C
-```
-
 ## Implementation
 
 ### 1. Amazon RDS
